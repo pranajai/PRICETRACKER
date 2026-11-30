@@ -37,8 +37,8 @@ PRICE_TRACKER/
    ```
 2. Unduh project ini dari GitHub, atau clone dengan perintah:
    ```
-   git clone https://github.com/pranajai/PRICE_TRACKER.git
-   cd PRICE_TRACKER
+   git clone https://github.com/pranajai/PRICETRACKER.git
+   cd PRICETRACKER
    ```
 3. Pastikan `price_tracker.py` dan `data_harga.txt` berada di folder yang sama, lalu jalankan:
    ```
